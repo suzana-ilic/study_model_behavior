@@ -30,12 +30,14 @@ A living document defining desired behavior for OpenAI's models, including objec
 
 **Claude's Constitution** (Anthropic, 2026)  
 Anthropic's transparent explanation of the principles guiding Claude's behavior, including the philosophy behind Constitutional AI.  
-🔗 https://www.anthropic.com/news/claude-new-constitution (2026) -- Older version:
+🔗 https://www.anthropic.com/news/updating-claudes-constitution -- Latest version (December, 2026)
+
+🔗 https://www.anthropic.com/news/claude-new-constitution (2026)
+
 🔗 https://www.anthropic.com/news/claudes-constitution (2023)
 
 - Introducing Bloom: an open source tool for automated behavioral evaluations
 🔗 https://www.anthropic.com/research/bloom
-
 
 ---
 
